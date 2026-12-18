@@ -343,4 +343,6 @@ Genuine screenshots captured from the running Kubernetes deployment are stored i
 - `screenshots/06-grafana-dashboard.png` — Grafana **Online Bookstore Monitoring** dashboard (all 4 panels live)
 - `screenshots/07-grafana-alerting.png` — Grafana Alert rules list showing `1 firing`
 - `screenshots/08-grafana-alert-rule-detail.png` — `High HTTP 5xx Error Rate (>5%)` alert rule in `Firing` state with evaluated values
+- `screenshots/09-k8s-verification-output.png` — `kubectl` status (`bookstore` and `monitoring` namespaces) and live API verification (`/health`, `/api/books`, `POST /api/orders`)
+- `screenshots/10-backend-metrics-endpoint.png` — Live backend Prometheus `/metrics` endpoint output
 
